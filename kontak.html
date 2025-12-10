@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pustaka Digital</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="asset/styles.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+</head>
+
+<body>
+
+<header class="site-header">
+    <h1 class="logo-text">Pustaka Digital</h1>
+    <img src="asset/image/unib1.png" class="logo-img">
+</header>
+
+<nav class="navbar-biru">
+    <ul>
+        <li><a href="index.html">Beranda</a></li>
+
+        <li class="has-submenu">
+            <a href="#" id="koleksiBtn">Koleksi ▼</a>
+            <ul class="submenu" id="submenuKoleksi">
+                <li><a href="fiksi.html">Buku Fiksi</a></li>
+                <li><a href="nonfiksi.html">Buku Nonfiksi</a></li>
+            </ul>
+        </li>
+
+        <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero-kontak d-flex align-items-center justify-content-center">
+    <div class="hero-text text-center text-white">
+        <h2 class="judul-utama">Hubungi Pustaka Digital</h2>
+        <h3 class="judul-sub">Kontak / Sosial Media Pustaka Digital</h3>
+        <p class="judul-kecil">Silakan hubungi kami melalui layanan berikut</p>
+    </div>
+</section>
+
+<!-- KARTU KONTAK -->
+<div class="container py-5">
+    <div class="row justify-content-center g-4">
+
+        <!-- TELEPON -->
+        <div class="col-md-4 text-center">
+            <div class="contact-card contact-telpon shadow d-flex align-items-center justify-content-center gap-3">
+                <i class="bi bi-telephone-fill contact-icon"></i>
+                <h4 class="contact-title mb-0">Telepon</h4>
+            </div>
+            <p class="contact-number">0812-3456-7890</p>
+            <p class="contact-info">Senin–Kamis 8:00 – 16:00 WIB</p>
+            <p class="contact-info2">Jumat–Minggu 8:00 – 11:30 WIB</p>
+        </div>
+
+        <!-- WHATSAPP -->
+        <div class="col-md-4 text-center">
+            <div class="contact-card contact-wa shadow d-flex align-items-center justify-content-center gap-3">
+                <i class="bi bi-whatsapp contact-icon"></i>
+                <h4 class="contact-title mb-0">WhatsApp</h4>
+            </div>
+            <p class="contact-number">0812-3456-7890</p>
+            <p class="contact-info">Senin–Kamis 8:00 – 16:00 WIB</p>
+            <p class="contact-info2">Jumat–Minggu 8:00 – 11:30 WIB</p>
+        </div>
+    </div>
+</div>
+
+<!-- FORMULIR KONTAK -->
+<div class="container py-4">
+    <div class="card shadow p-4" style="max-width:600px; margin:auto;">
+        <h4 class="text-center mb-3">Pesanan</h4>
+
+        <form>
+            <div class="mb-3">
+                <label class="form-label">Nama</label>
+                <input type="text" class="form-control" placeholder="Masukkan nama Anda">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" placeholder="Masukkan email Anda">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Pesan</label>
+                <textarea class="form-control" rows="4" placeholder="Tuliskan pesan Anda"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">Kirim</button>
+        </form>
+    </div>
+</div>
+
+<script src="asset/script.js"></script>
+
+<footer class="footer">
+    © 2025 Pustaka Digital - All Rights Reserved
+</footer>
+
+</body>
+</html>

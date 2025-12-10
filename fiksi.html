@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buku Fiksi</title>
+
+<!-- BOOTSTRAP CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- FONT -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<!-- CSS PUNYA KAMU -->
+<link rel="stylesheet" href="asset/styles.css">
+</head>
+
+<body class="page-buku">
+
+<header class="site-header">
+    <h1 class="logo-text">Pustaka Digital</h1>
+    <img src="asset/image/unib1.png" class="logo-img">
+</header>
+
+<nav class="navbar-biru">
+    <ul>
+        <li><a href="index.html">Beranda</a></li>
+
+        <li class="has-submenu">
+            <a href="#" id="koleksiBtn">Koleksi ▼</a>
+            <ul class="submenu" id="submenuKoleksi">
+                <li><a href="fiksi.html">Buku Fiksi</a></li>
+                <li><a href="nonfiksi.html">Buku Nonfiksi</a></li>
+            </ul>
+        </li>
+
+        <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+</nav>
+
+<!-- ==================== -->
+<!--   KATALOG BUKU       -->
+<!-- ==================== -->
+<section class="container py-4">
+
+    <h2 class="mb-1">Daftar Buku Fiksi</h2>
+
+     <div class="text-end mt-3 mb-3">
+        <button id="btnMore" class="btn btn-primary">Lihat semua</button>
+    </div>
+
+    <div class="row g-4">
+
+       <!-- Kartu Buku 1 -->
+        <div class="col-md-4" id="laskar_pelangi">
+            <div class="card shadow-sm">
+                <img src="asset/image/laskarpelangi.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Laskar Pelangi</h5>
+                    <p class="card-text">Andrea Hirata</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'Laskar Pelangi',
+                                'Andrea Hirata',
+                                'Berangkat dari kisah nyata perjuangan sepuluh anak miskin di Belitung dalam memperoleh pendidikan. Mereka berjuang bersama guru yang berdedikasi untuk mengalahkan kemiskinan dan keterbatasan. Cerita ini memberikan inspirasi tentang mimpi, persahabatan, dan harapan.',
+                                'asset/image/laskarpelangi.jpeg',
+                                'Bentang Pustaka',
+                                '530',
+                                '2005'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 98.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kartu Buku 2 -->
+        <div class="col-md-4" id="laut_bercerita">
+            <div class="card shadow-sm">
+                <img src="asset/image/lautbercerita.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Laut Bercerita</h5>
+                    <p class="card-text">Leila S. Chudori</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'Laut Bercerita',
+                                'Leila S. Chudori',
+                                'Novel ini berlatar peristiwa kelam tahun 1998 di Indonesia. Cerita melalui dua sudut pandang: Biru Laut, mahasiswa aktivis yang diculik, dan Asmara Jati, adik Laut. Novel ini menggambarkan perjuangan, persahabatan, cinta, dan kehilangan para aktivis serta kepedihan keluarga yang mencari kebenaran.',
+                                'asset/image/lautbercerita.jpeg',
+                                'Gramedia Pustaka Utama',
+                                '390',
+                                '2017'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 102.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+          <!-- Kartu Buku 3 -->
+      <div class="col-md-4" id="tenggelamnya_kapal_vdw">
+            <div class="card shadow-sm">
+                <img src="asset/image/tenggelamnyakapal.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Tenggelamnya Kapal V.D.W</h5>
+                    <p class="card-text">Hamka</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'Tenggelamnya Kapal Van DEr Wijck',
+                                'Hamka',
+                                'Mengisahkan cinta segitiga antara Zainuddin, Hayati, dan Aziz, yang dihancurkan oleh adat Minangkabau mengenai garis keturunan. Konflik adat dan cinta berakhir dengan tragedi tenggelamnya Kapal Van der Wijck, menggambarkan pengorbanan, harga diri, dan luka sosial.',
+                                'asset/image/tenggelamnyakapal.jpeg',
+                                'Gema Insani',
+                                '240',
+                                '1938'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 68.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+        <!-- Kartu Buku 4 -->
+        <div class="col-md-4" id="cantik_itu_luka">
+            <div class="card shadow-sm">
+                <img src="asset/image/cantikituluka.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Cantik Itu Luka</h5>
+                    <p class="card-text">Eka Kurniawan</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'Cantik Itu Luka',
+                                'Eka Kurniawan',
+                                'Dibuka dengan kebangkitan Dewi Ayu setelah mati 21 tahun. Novel ini memadukan mitos, sejarah, dan tragedi keluarga dari masa kolonial hingga pasca-kemerdekaan. Kisah ini menggambarkan kecantikan sebagai kutukan dan luka mendalam dalam perjalanan bangsa.',
+                                'asset/image/cantikituluka.jpeg',
+                                'Gramedia Pustaka Utama',
+                                '500+',
+                                '2002'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 115.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+       
+
+        <!-- Kartu Buku 5 -->
+        <div class="col-md-4" id="gadis_pantai">
+            <div class="card shadow-sm">
+                <img src="asset/image/gadispantai.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Gadis Pantai</h5>
+                    <p class="card-text">Pramoedya Ananta Toer</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'Gadis Pantai',
+                                'Pramoedya Ananta Toer',
+                                'Mengisahkan seorang gadis desa nelayan yang dipinang menjadi istri seorang bangsawan tinggi. Ia mendapat status sosial tinggi, tetapi harus mengorbankan identitas dan kebebasannya. Kisah ini menjadi kritik sosial terhadap feodalisme dan ketidakadilan gender.',
+                                'asset/image/gadispantai.jpeg',
+                                'lentera Dipantara',
+                                '270',
+                                '1987'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 70.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+        <!-- Kartu Buku 6 -->
+        <div class="col-md-4" id="ronggeng_dukuh_paruk">
+            <div class="card shadow-sm">
+                <img src="asset/image/ronggeng.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Ronggeng Dukuh Paruk</h5>
+                    <p class="card-text">Ahmad Tohari</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'Ronggeng Dukuh Paruk',
+                                'Ahmad Tohari',
+                                'Berlatar di Dukuh Paruk, novel ini berpusat pada Srintil, gadis yang ditakdirkan menjadi ronggeng. Cerita menggambarkan tradisi, kepercayaan, dan tragedi yang menimpa masyarakat desa serta dampak peristiwa politik 1965 yang mengubah nasib mereka.',
+                                'asset/image/ronggeng.jpeg',
+                                'Gramedia Pustaka Utama',
+                                '410',
+                                '1982'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 89.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kartu Buku 7 -->
+        <div class="col-md-4" id="hujan">
+            <div class="card shadow-sm">
+                <img src="asset/image/hujan.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Hujan</h5>
+                    <p class="card-text">Tere Liye</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'Hujan',
+                                'Tere Liye',
+                                'Hujan karya Tere Liye berkisah tentang Lail, gadis yatim piatu yang selamat dari bencana alam (letusan gunung berapi dan gempa bumi) di masa depan (tahun 2042-2050-an), di mana ia bertemu Esok, yang menyelamatkannya dan menjadi sosok penting dalam hidupnya, namun keduanya terpisah akibat bencana dan kehidupan yang berbeda.',
+                                'asset/image/hujan.jpeg',
+                                'Gramedia',
+                                '320',
+                                '2016'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 99.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kartu Buku 8 -->
+        <div class="col-md-4" id="namaku_alam">
+            <div class="card shadow-sm">
+                <img src="asset/image/namakualam.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Namaku Alam</h5>
+                    <p class="card-text">Leila S. Chudori</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'Namaku Alam',
+                                'Leila S. Chudori',
+                                'Namaku Alam adalah novel karya Leila S. Chudori yang menceritakan kisah Segara Alam, anak dari seorang tahanan politik era Orde Baru. Novel ini bergenre coming of age, berfokus pada perjalanan Alam mencari identitas di tengah stigma dan diskriminasi yang dihadapi keluarganya. Melalui photographic memorynya, ia mengingat kembali masa kecilnya yang traumatis hingga masa remajanya.',
+                                'asset/image/namakualam.jpeg',
+                                'Gramedia Pustaka Utama',
+                                '400',
+                                '2023'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 120.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kartu Buku 9 -->
+        <div class="col-md-4" id="perahu_kertas">
+            <div class="card shadow-sm">
+                <img src="asset/image/perahukertas.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Perahu Kertas</h5>
+                    <p class="card-text">Dee Lestari</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'Perahu Kertas',
+                                'Dee Lestari',
+                                'Perahu Kertas menceritakan kisah cinta dan pencarian jati diri dua sahabat, Kugy (penulis dongeng) dan Keenan (pelukis), yang bertemu saat kuliah di Bandung, di mana mereka saling mendukung impian namun menghadapi rumitnya hubungan, pilihan hidup, dan dinamika cinta segitiga yang menguji persahabatan mereka hingga dewasa, semuanya dilambangkan dengan perahu kertas sebagai harapan yang rapuh.',
+                                'asset/image/perahukertas.jpeg',
+                                'Bentang Pustaka',
+                                '440+',
+                                '2003'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 95.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- MODAL DETAIL -->
+<div class="modal fade" id="modalDetail" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="detailTitle">Judul Buku</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body d-flex gap-4 align-items-start">
+                <img id="detailImage" src="" class="img-fluid rounded shadow" style="width:320px; max-width:100%;">
+
+                <div>
+                    <p><strong>Penulis:</strong> <span id="detailAuthor"></span></p>
+                    <p><strong>Penerbit:</strong> <span id="detailPublisher"></span></p>
+                    <p><strong>Halaman:</strong> <span id="detailPages"></span></p>
+                    <p><strong>Terbit:</strong> <span id="detailDate"></span></p>
+                    <p id="detailDescription"></p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- BOOTSTRAP JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JS PUNYA KAMU -->
+<script src="asset/script.js"></script>
+
+<script>
+function openDetail(title, author, description, image, publisher, pages, date) {
+    document.getElementById("detailTitle").innerText = title;
+    document.getElementById("detailAuthor").innerText = author;
+    document.getElementById("detailDescription").innerText = description;
+    document.getElementById("detailImage").src = image;
+    document.getElementById("detailPublisher").innerText = publisher;
+    document.getElementById("detailPages").innerText = pages;
+    document.getElementById("detailDate").innerText = date;
+}
+</script>
+
+<script>
+// SEMBUNYIKAN buku setelah index ke-2 (mulai dari index 3)
+document.addEventListener("DOMContentLoaded", function() {
+    const books = document.querySelectorAll(".col-md-4");
+    const btn = document.getElementById("btnMore");
+
+    // Sembunyikan buku mulai dari index 3 (buku ke-4)
+    for (let i = 3; i < books.length; i++) {
+        books[i].classList.add("hidden-books");
+    }
+
+    // Event tombol selengkapnya
+    btn.addEventListener("click", function() {
+        for (let i = 3; i < books.length; i++) {
+            books[i].classList.remove("hidden-books");
+        }
+        btn.style.display = "none"; // sembunyikan tombol
+    });
+});
+</script>
+
+<!-- Bagian akhir HTML halaman -->
+<script>
+// Scroll otomatis jika ada hash (contoh: #laskar_pelangi)
+document.addEventListener("DOMContentLoaded", function () {
+    const hash = window.location.hash;
+    if (hash) {
+        const target = document.querySelector(hash);
+        if (target) {
+            target.scrollIntoView({ behavior: "smooth", block: "center" });
+            target.classList.add("highlight-book");
+            setTimeout(() => target.classList.remove("highlight-book"), 2500);
+        }
+    }
+});
+</script>
+<footer class="footer">
+    © 2025 Pustaka Digital - All Rights Reserved
+</footer>
+
+
+</body>
+</html>

@@ -1,0 +1,333 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+/* ===================== */
+/* HEADER PUTIH */
+/* ===================== */
+
+.site-header {
+    background: white;
+    padding: 15px 0 20px 0; /* Jarak atas bawah */
+    position: relative; /* supaya teks/logo bisa diposisikan absolut. */
+    text-align: center; /* logo gambar di tengah secara horizontal. */
+}
+
+
+ /*  Judul Besar*/
+.logo-text {  
+    position: absolute;
+    top: 22px; left: 22px; /*  judul pindah ke pojok kiri atas.  */
+    font-size: 30px;
+    font-weight: bold;  /*  judul pindah ke pojok kiri atas.  */
+    color: rgb(0, 62, 179);
+    font-family: "Bebas Neue", sans-serif;
+}
+
+/*  logo  */
+.logo-img {
+    height: 50px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ===================== */
+/* NAVBAR */
+/* ===================== */
+
+.navbar-biru {
+    background: rgb(0, 62, 179);
+    padding: 10px 0;
+}
+
+.navbar-biru ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px; /* jarak antar menu */
+}
+
+.navbar-biru ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.navbar-biru ul li a:hover {
+    color: rgb(255, 225, 52);
+}
+
+/* Dropdown */
+.has-submenu {
+    position: relative;
+}
+
+.submenu {
+    display: none !important;
+    position: absolute;
+    top: 30px;
+    left: -20px;
+    background: white;
+    border-radius: 10px;
+    width: 150px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+    z-index: 999;
+}
+
+.submenu li a {
+    display: block;
+    padding: 10px 15px;
+    color: black !important;
+}
+
+.submenu li a:hover {
+    background: #eee;
+}
+
+.submenu.show {
+    display: block !important;
+}
+
+/* ===================== */ /* HERO */ /* ===================== */
+
+ /* bg halaman depan*/
+.hero { 
+    background-image: url("image/bgunib.jpeg"); 
+    background-size: cover; 
+    background-position: center; 
+    height: 520px; 
+    position: relative; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+ } 
+ .hero::before { 
+    content: ""; 
+    position: absolute; 
+    inset: 0; 
+    background: rgba(0, 0, 0, 0.35); 
+} 
+.hero-inner { 
+    position: relative; 
+    text-align: center; 
+    color: white; 
+    z-index: 2; 
+} 
+.hero-inner h2 { 
+    font-size: 40px; 
+    font-weight: bold; 
+    margin-bottom: 20px; 
+    text-shadow: 2px 2px 5px black; 
+} 
+.hero-subtitle { 
+    font-size: 18px; /* ukuran kecil */ 
+    font-weight: 400; 
+    margin-top: 0; /* rapat ke judul */ 
+    margin-bottom: 20px; /* jarak ke search bar */ 
+    color: #ffffff;  
+    text-shadow: 1px 1px 3px black;
+    } 
+    /* ===================== */ /* SEARCH BAR ROUNDED */ /* ===================== */ 
+.search-rounded { 
+    width: 800px; 
+    border-radius: 50px !important; 
+    overflow: hidden; 
+    box-shadow: 0 0 10px rgba(0,0,0,0.25); 
+} 
+.search-rounded input { 
+    border-radius: 0 !important; 
+} 
+.search-rounded .input-group-text { 
+    border-radius: 50px 0 0 50px !important; 
+}
+.search-rounded .btn { 
+    border-radius: 0 50px 50px 0 !important;
+} 
+     /* ===================== */ /* RESPONSIVE */ /* ===================== */ 
+ @media (max-width: 768px) { 
+.search-rounded { width: 300px; } 
+.navbar-biru ul { flex-direction: column; gap: 10px; flex-wrap: nowrap !important; } 
+.submenu { position: static; width: 100%; box-shadow: none; } 
+} 
+    /* ========== CUSTOM TOMBOL BIRU ========== */ 
+.btn-custom-blue { 
+    background-color: rgb(0, 62, 179) !important; /* biru pilihanmu */ 
+    border-color: rgb(0, 62, 179) !important; 
+} 
+.btn-custom-blue:hover { 
+    background-color: #002244 !important; /* warna saat hover */ 
+    border-color: #002244!important; 
+} 
+
+    /* ========== HALAMAN BUKU ========== */ 
+.page-buku { 
+    background-color: #eef2f7; /* abu lembut */ 
+    min-height: 100vh; /* biar seluruh halaman terwarnai */ 
+} 
+.hidden-books { 
+    display: none; 
+} 
+.btn-primary { 
+    background-color: #003366 !important; 
+    color: white !important; 
+    border: none !important; 
+} 
+.btn-primary:hover { 
+    background-color: #002244 !important; 
+    color: white !important; 
+}
+
+/* ===================== */
+/* HERO KONTAK */
+/* ===================== */
+
+.hero-kontak {
+    background-image: url("image/bgrak.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    position: relative;
+}
+
+/* overlay abu-abu gradient dari atas */
+.hero-kontak::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(200, 200, 200, 0.70),   /* makin tebal di atas */
+        rgba(210, 210, 210, 0.65)    /* makin tebal di bawah */
+    );
+}
+
+
+
+/* ===================== */
+/* TEKS DI DALAM HERO */
+/* ===================== */
+
+.hero-text {
+    position: relative;
+    z-index: 2;
+    margin-top: 20px;        /* geser naik / turun */
+}
+
+.judul-utama {
+    font-size: 25px;         /* ukuran lebih kecil */
+    font-weight: 700;
+    text-shadow: 2px 2px 4px black;
+    margin-bottom: 8px;
+}
+
+.judul-sub {
+    font-size: 35px;         /* lebih besar dari judul kecil */
+    font-weight: 600;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 3px black;
+}
+
+.judul-kecil {
+    font-size: 15px;         /* paling kecil */
+    font-weight: 300;        /* tipis */
+    opacity: 20;
+}
+
+/* ===================== */
+/* CONTACT CARD */
+/* ===================== */
+
+.contact-card {
+   border-radius: 15px;
+    padding: 15px 20px; /* beri ruang lebih untuk teks di samping ikon */
+    width: 300px; 
+    margin: auto;
+    color: white; /* teks putih */
+}
+
+/* Icon */
+.contact-icon {
+    font-size: 40px;  /* diperkecil */
+}
+
+/* Warna kotak  */
+.contact-telpon {
+    background-color: rgb(160, 0, 0);
+}
+
+.contact-wa {
+    background-color: rgb(8, 161, 28);
+}
+/* DI BAWAH KOTAK*/
+.contact-number {
+    margin-top: 15px;   /* jarak antara kotak dan nomor */
+    font-size: 25px;
+    font-weight: 500;
+    color: black;       
+}
+
+.contact-info {
+    margin-top: 5px;      /* jarak dari nomor */
+    font-size: 20px;       
+    font-weight: 400;
+    color: black;          
+}
+
+.contact-info2 {
+    margin-top: -15px;      /* jarak dari nomor */
+    font-size: 20px;       
+    font-weight: 400;
+    color: black;          
+}
+
+
+.contact-card .contact-icon {
+    font-size: 20px;
+    color: white; /* ikon putih */
+}
+
+
+/* ===================== */
+/* RESPONSIVE */
+/* ===================== */
+
+@media (max-width: 768px) {
+    .navbar-biru ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .submenu {
+        position: static;
+        width: 100%;
+        box-shadow: none;
+    }
+
+    .hero-kontak h2 {
+        font-size: 32px;
+    }
+}
+.highlight-book {
+    animation: highlightGlow 2s ease-in-out;
+}
+
+@keyframes highlightGlow {
+    0% { box-shadow: 0 0 0px yellow; }
+    50% { box-shadow: 0 0 25px yellow; }
+    100% { box-shadow: 0 0 0px yellow; }
+}
+
+.footer {
+    background: #727171;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 40px;
+    font-size: 15px;
+}

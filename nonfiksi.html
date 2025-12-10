@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buku Fiksi</title>
+
+<!-- BOOTSTRAP CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- FONT -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<!-- CSS PUNYA KAMU -->
+<link rel="stylesheet" href="asset/styles.css">
+</head>
+
+<body class="page-buku">
+
+<header class="site-header">
+    <h1 class="logo-text">Pustaka Digital</h1>
+    <img src="asset/image/unib1.png" class="logo-img">
+</header>
+
+<nav class="navbar-biru">
+    <ul>
+        <li><a href="index.html">Beranda</a></li>
+
+        <li class="has-submenu">
+            <a href="#" id="koleksiBtn">Koleksi ▼</a>
+            <ul class="submenu" id="submenuKoleksi">
+                <li><a href="fiksi.html">Buku Fiksi</a></li>
+                <li><a href="nonfiksi.html">Buku Nonfiksi</a></li>
+            </ul>
+        </li>
+
+        <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+</nav>
+
+<!-- ==================== -->
+<!--   KATALOG BUKU       -->
+<!-- ==================== -->
+<section class="container py-4">
+
+    <h2 class="mb-1">Daftar Buku Non Fiksi</h2>
+
+     <div class="text-end mt-3 mb-3">
+        <button id="btnMore" class="btn btn-primary">Lihat Semua</button>
+    </div>
+
+    <div class="row g-4">
+
+        <!-- Kartu Buku 1 -->
+        <div class="col-md-4" id="filosofi_teras">
+            <div class="card shadow-sm">
+                <img src="asset/image/filosofi.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Filosofi Teras</h5>
+                    <p class="card-text">Henry Manampiring</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'Filosofi Teras',
+                                'Henry Manampiring',
+                                'Buku ini memperkenalkan Stoisisme, sebuah filosofi kuno dari Yunani dan Romawi, dengan cara yang sangat relevan untuk mengatasi tekanan hidup modern. Pembaca diajak untuk memahami prinsip dikotomi kendali, yaitu memilah mana hal yang bisa kita kontrol (pikiran, sikap) dan mana yang tidak (peristiwa eksternal, opini orang lain). Tujuannya adalah membantu kita membangun ketahanan mental dan mencapai ketenangan batin di tengah hiruk pikuk kehidupan.',
+                                'asset/image/filosofi.jpeg',
+                                'Kompas',
+                                '348',
+                                '2018'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 110.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kartu Buku 2 -->
+        <div class="col-md-4" id="sebuah_seni_untuk_bersikap_bodo_amat">
+            <div class="card shadow-sm">
+                <img src="asset/image/sebuahseni.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Sebuah Seni untuk Bersikap Bodo Amat</h5>
+                    <p class="card-text">Mark Manson</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'Sebuah Seni untuk Bersikap Bodo Amat',
+                                'Mark Manson',
+                                'Melalui buku pengembangan diri ini, Mark Manson memberikan sudut pandang yang jujur dan menyegarkan. Ia berargumen bahwa kunci hidup yang lebih baik bukanlah dengan selalu berusaha menjadi positif, melainkan dengan menerima kekurangan dan kegagalan. Konsep bodo amat yang ia tawarkan adalah tentang memprioritaskan energi kita hanya pada hal-hal yang benar-benar penting dan bernilai bagi diri kita, serta memilih perjuangan yang layak dijalani.',
+                                'asset/image/sebuahseni.jpeg',
+                                'Gramedia Pustaka Utama',
+                                '256',
+                                '2016'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 105.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kartu Buku 3 -->
+        <div class="col-md-4" id="sejarah_dunia_abad_pertengahan">
+            <div class="card shadow-sm">
+                <img src="asset/image/sejarah.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Sejarah Dunia Abad Pertengahan</h5>
+                    <p class="card-text">Susan Wise Bauer</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'Sejarah Dunia Abad Pertengahan',
+                                'Susan Wise Bauer',
+                                'Buku ini merupakan bagian dari seri sejarah dunia yang komprehensif. Isi buku mencakup periode yang krusial, mulai dari Pertobatan Konstantinus hingga Perang Salib Pertama. Keistimewaannya adalah cakupannya yang luas, tidak hanya di Eropa, tetapi juga mencakup perkembangan peradaban besar di Asia dan Afrika, sehingga memberikan gambaran utuh dan mendalam tentang bagaimana dunia berubah pada periode Abad Pertengahan.',
+                                'asset/image/sejarah.jpeg',
+                                'Elex Media Komputindo',
+                                '832',
+                                '2016'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 250.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kartu Buku 4 -->
+        <div class="col-md-4" id="tjokroaminoto_sebuah_biografi">
+            <div class="card shadow-sm">
+                <img src="asset/image/biografi.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Tjokroaminoto : sebuah biografi</h5>
+                    <p class="card-text">Sayyidah Mawani</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'Tjokroaminoto : sebuah biografi',
+                                'Sayyidah Mawani',
+                                'Biografi ini mengisahkan perjalanan hidup Oemar Said Tjokroaminoto, seorang tokoh pergerakan nasional yang sangat berpengaruh dan dikenal sebagai Raja Jawa Tanpa Mahkota. Buku ini merinci peran penting beliau sebagai pemimpin Sarekat Islam dan bagaimana beliau mendidik serta memengaruhi tokoh-tokoh muda yang kemudian menjadi pemimpin kunci bangsa Indonesia di masa depan.',
+                                'asset/image/biografi.jpeg',
+                                'Ar-Ruzz Media',
+                                '300+',
+                                '2018'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 95.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kartu Buku 5 -->
+        <div class="col-md-4" id="dari_penjara_ke_penjara">
+            <div class="card shadow-sm">
+                <img src="asset/image/daripenjara.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Dari Penjara ke Penjara</h5>
+                    <p class="card-text">Tan Malaka</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'Dari Penjara ke Penjara',
+                                'Tan Malaka',
+                                'Ini adalah otobiografi dari Tan Malaka, seorang revolusioner dan pahlawan nasional. Buku ini adalah catatan pribadinya mengenai perjuangannya melawan imperialisme di berbagai negara, yang sering kali membawanya harus hidup dalam pelarian dan berpindah-pindah dari satu penjara ke penjara lain. Kisahnya memberikan wawasan langsung mengenai pemikiran, ideologi, dan pengorbanan yang ia lakukan demi kemerdekaan dan cita-cita bangsanya.',
+                                'asset/image/daripenjara.jpeg',
+                                'Gramedia Pustaka Utama',
+                                '700+',
+                                '1970'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 160.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kartu Buku 6 -->
+        <div class="col-md-4" id="lima_cerita">
+            <div class="card shadow-sm">
+                <img src="asset/image/limacerita.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Lima Cerita</h5>
+                    <p class="card-text">Desi Anwar</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'Lima Cerita',
+                                'Desi Anwar',
+                                'Kumpulan kisah pendek dari Desi Anwar ini berfokus pada tema sentral Kisah-Kisah Menjadi Dewasa. Melalui lima cerita yang disajikan, penulis mengajak pembaca untuk merenungkan proses pendewasaan, termasuk menghadapi cinta, kehilangan, pengambilan keputusan, dan pencarian makna hidup.',
+                                'asset/image/limacerita.jpeg',
+                                'Gramedia',
+                                '150+',
+                                '2019'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 90.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kartu Buku 7 -->
+        <div class="col-md-4" id="segala_galanya_ambyar">
+            <div class="card shadow-sm">
+                <img src="asset/image/segala.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Segala-galanya Ambyar</h5>
+                    <p class="card-text">Mark Manson</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'Segala-galanya Ambyar',
+                                'Mark Manson',
+                                'Segala-Galanya Ambyar karya Mark Manson ini membahas harapan sebagai kunci menghadapi kekacauan hidup, menjelaskan mengapa dunia terasa ambyar akibat harapan delusional yang tidak realistis, serta cara membangun harapan sehat melalui kendali diri, nilai-nilai, dan penerimaan penderitaan.',
+                                'asset/image/segala.jpeg',
+                                'Grasindo',
+                                '300',
+                                '2020'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 89.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kartu Buku 8 -->
+        <div class="col-md-4" id="a_journey_through_time">
+            <div class="card shadow-sm">
+                <img src="asset/image/ajourny.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">A Journey Through Time: The Memoir Of Utomo Joso Dirjo</h5>
+                    <p class="card-text">Agus Adi Prasetyo dan Marya Harti Ningsih</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'A Journey Through Time: The Memoir Of Utomo Joso Dirjo',
+                                'Agus Adi Prasetyo dan Marya Harti Ningsih',
+                                'Buku A Journey Through Time: The Memoir of Utomo Josodirdjo menceritakan perjalanan hidup Utomo Josodirdjo (1930–2022), Bapak Akuntansi Indonesia, dari masa kecil di Malang hingga kontribusi besar dalam merevolusi sistem akuntansi Indonesia dari model Belanda ke model Amerika modern.',
+                                'asset/image/ajourny.jpeg',
+                                'Gramedia Pustaka Utama',
+                                '300',
+                                '2020'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 150.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kartu Buku 9 -->
+        <div class="col-md-4" id="whats_so_wrong_about_your_life">
+            <div class="card shadow-sm">
+                <img src="asset/image/whats.jpeg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">What's So Wrong About Yor life</h5>
+                    <p class="card-text">Ardhi Mohamad</p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <button class="btn btn-primary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalDetail"
+                            onclick="openDetail(
+                                'Whats So Wrong About Yor life',
+                                'Ardhi Mohamad',
+                                ' Whats So Wrong About Your Life karya Ardhi Mohamad adalah buku pengembangan diri tentang mengatasi kegelisahan masa dewasa (terutama quarter life crisis) dengan mengupas pemikiran keliru tentang cinta, kesuksesan, dan kebahagiaan. Buku ini membahas masalah seperti mimpi tak tercapai, kekecewaan percintaan, dan rasa tidak adil, menggunakan format You think... untuk menantang stereotip, lalu menawarkan perspektif baru bahwa definisi sukses itu subjektif, pentingnya hubungan dengan Tuhan dan orang tua, serta menerima bahwa hidup penuh proses yang perlu dihadapi dengan bijak.',
+                                'asset/image/whats.jpeg',
+                                'Gramedia',
+                                '200',
+                                '2019'
+                            )"
+                        >Detail</button>
+
+                        <span class="text-danger fw-bold fs-6">Rp 85.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- MODAL DETAIL -->
+<div class="modal fade" id="modalDetail" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="detailTitle">Judul Buku</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body d-flex gap-4 align-items-start">
+                <img id="detailImage" src="" class="img-fluid rounded shadow" style="width:320px; max-width:100%;">
+
+                <div>
+                    <p><strong>Penulis:</strong> <span id="detailAuthor"></span></p>
+                    <p><strong>Penerbit:</strong> <span id="detailPublisher"></span></p>
+                    <p><strong>Halaman:</strong> <span id="detailPages"></span></p>
+                    <p><strong>Terbit:</strong> <span id="detailDate"></span></p>
+                    <p id="detailDescription"></p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- BOOTSTRAP JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JS PUNYA KAMU -->
+<script src="asset/script.js"></script>
+
+<script>
+function openDetail(title, author, description, image, publisher, pages, date) {
+    document.getElementById("detailTitle").innerText = title;
+    document.getElementById("detailAuthor").innerText = author;
+    document.getElementById("detailDescription").innerText = description;
+    document.getElementById("detailImage").src = image;
+    document.getElementById("detailPublisher").innerText = publisher;
+    document.getElementById("detailPages").innerText = pages;
+    document.getElementById("detailDate").innerText = date;
+}
+</script>
+
+<script>
+// SEMBUNYIKAN buku setelah index ke-2 (mulai dari index 3)
+document.addEventListener("DOMContentLoaded", function() {
+    const books = document.querySelectorAll(".col-md-4");
+    const btn = document.getElementById("btnMore");
+
+    // Sembunyikan buku mulai dari index 3 (buku ke-4)
+    for (let i = 3; i < books.length; i++) {
+        books[i].classList.add("hidden-books");
+    }
+
+    // Event tombol selengkapnya
+    btn.addEventListener("click", function() {
+        for (let i = 3; i < books.length; i++) {
+            books[i].classList.remove("hidden-books");
+        }
+        btn.style.display = "none"; // sembunyikan tombol
+    });
+});
+</script>
+</body>
+
+<footer class="footer">
+    © 2025 Pustaka Digital - All Rights Reserved
+</footer>
+
+</body>
+</html>
